@@ -3008,7 +3008,7 @@ if(location.hash.indexOf('#tiktinpdf=')===0){ try{
   const st=JSON.parse(new TextDecoder().decode(Uint8Array.from(bin,c=>c.charCodeAt(0))));
   applyState(st); render();
   history.replaceState(null,'',location.pathname+location.search);
-  setTimeout(()=>toast('החדר נטען מ-TIKTINPDF. להחזרת שינויים: שמירת טופס, ובתוכנה – קליטה מהאפליקציה'),300);
+  setTimeout(()=>saveToast('החדר נטען מ-TIKTINPDF. להחזרת שינויים: שמירת טופס, ובתוכנה – קליטה מהאפליקציה'),300);
 }catch(e){ console.log('tiktinpdf', e); } }
 </script>
 <script>
